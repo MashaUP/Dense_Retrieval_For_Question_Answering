@@ -1,0 +1,15 @@
+[project]
+name = "MNLP_2026_Homework_1"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Zunza5 & MashaUP", email = "cazualdi@icloud.com"},
+]
+dependencies = ["datasets>=4.8.4", "torch>=2.11.0", "ipykernel>=7.2.0", "pip>=26.0.1", "iprogress>=0.4"]
+requires-python = "==3.12.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
