@@ -1,0 +1,11 @@
+{
+    "DistilBERT Base": 233.14355564117432,
+    "MiniLM Base": 109.96397399902344,
+    "DistilBERT (MNRL)": 238.69607949256897,
+    "BGE-Small": 182.23911714553833,
+    "MiniLM (MNRL)": 135.40364336967468,
+    "DistilBERT (Triplet)": 239.61295008659363,
+    "Re-Ranked (Tuned)": 183.80308651924133,
+    "Re-Ranked (Base)": 158.0443947315216,
+    "Semantic Chunking (A6)": 90.11382627487183
+}

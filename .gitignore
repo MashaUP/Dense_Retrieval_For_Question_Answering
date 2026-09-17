@@ -6,6 +6,7 @@ __pycache__/
 .pdm-python
 data/*/
 data/
-output/
+output/models/
+output/*.npy
 .ds_store
 .DS_Store
