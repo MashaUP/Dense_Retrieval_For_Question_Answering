@@ -1,9 +1,10 @@
 [project]
 name = "MNLP_2026_Homework_1"
 version = "0.1.0"
-description = "Default template for PDM package"
+description = "Dense passage retrieval for question answering: baselines, fine-tuning, re-ranking and semantic chunking"
 authors = [
-    {name = "Zunza5 & MashaUP", email = "cazualdi@icloud.com"},
+    {name = "Luca Zualdi"},
+    {name = "Andrea Masciarelli"},
 ]
 dependencies = [
     "datasets>=4.8.4",

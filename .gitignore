@@ -1,12 +1,12 @@
-.py[cod]
+*.py[cod]
 __pycache__/
 .mypy_cache/
 .pytest_cache/
 .ruff_cache/
 .pdm-python
-data/*/
 data/
 output/models/
 output/*.npy
-.ds_store
 .DS_Store
+.venv/
+.ipynb_checkpoints/
