@@ -10,7 +10,7 @@ Every question comes with its own list of Wikipedia passages (27 on average) and
 
 ![Mean reciprocal rank by system](docs/img/mrr-by-system.png)
 
-> **Part 1 of 2.** The rankings produced here are the input of [MNLP_2026_Homework_2](https://github.com/MashaUP/MNLP_2026_Homework_2), where small language models turn the retrieved passages into answers.
+> **Part 1 of 2.** The rankings produced here are the input of [RAG_LoRA_and_Distillation](https://github.com/MashaUP/RAG_LoRA_and_Distillation), where small language models turn the retrieved passages into answers.
 
 ## What we found
 
@@ -62,8 +62,8 @@ File names follow `Better_Than_C-3PO-<test|blind>-<system>.jsonl`, for example `
 The notebook downloads the dataset ([sapienzanlp-course-materials/hw-mnlp-2026](https://huggingface.co/datasets/sapienzanlp-course-materials/hw-mnlp-2026)) and the models from Hugging Face, trains the encoders and writes everything to `output/`. The saved run took 1 h 07 min on a CUDA GPU.
 
 ```bash
-git clone https://github.com/MashaUP/MNLP_2026_Homework_1.git
-cd MNLP_2026_Homework_1
+git clone https://github.com/MashaUP/Dense_Retrieval_For_Question_Answering.git
+cd Dense_Retrieval_For_Question_Answering
 pdm install            # Windows (CUDA) and macOS: the lock file pins a PyTorch nightly
 ```
 
